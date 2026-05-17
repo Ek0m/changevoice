@@ -254,8 +254,8 @@ To boot up the complete, high-fidelity VoiceShift AI Dubbing Workspace locally:
 
 1. Clone the repository and navigate to its folder:
    ```bash
-   git clone https://github.com/settlesettle/demo-voiceshift.git
-   cd demo-voiceshift
+   git clone https://github.com/ek0mn/changevoice.git
+   cd changevoice
    ```
 
 2. Install dependencies:

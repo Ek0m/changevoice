@@ -223,7 +223,7 @@ export default function Home() {
             </div>
             <div>
               <span className="text-sm font-extrabold tracking-widest text-white uppercase bg-clip-text bg-gradient-to-r from-white to-zinc-400">
-                VoiceShift
+                ChangeVoice
               </span>
               <span className="text-[9px] font-bold text-cyan-400 uppercase tracking-widest block leading-none">
                 AI Dubbing API
