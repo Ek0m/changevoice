@@ -25,7 +25,7 @@ Add your SettleSettle API credentials and parameters to your local environment f
 ```bash
 # SettleSettle Dashboard Credentials
 SETTLESETTLE_API_KEY=ss_live_xxxxxxxxxxxxxxxxxxxxxxxx
-SETTLESETTLE_BASE_URL=https://settlesettle-api.onrender.com
+SETTLESETTLE_BASE_URL=https://api.settlesettle.uno/v1
 
 # Demo Account Credentials (No authentication required for demo sandbox)
 NEXT_PUBLIC_TEST_USER_ID=voiceshift_demo_user
