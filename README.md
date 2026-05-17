@@ -42,18 +42,25 @@ Create a singleton instance of the SettleSettle client in `lib/settle.ts` to pre
 // lib/settle.ts
 import { SettleSettle } from 'settlesettle'
 
-const globalForSettle = global as unknown as { settle: SettleSettle }
+// 1. Declare 'settle' in the global scope so it's typed everywhere
+declare global {
+  var settle: SettleSettle;
+}
 
-export const settle =
-  globalForSettle.settle ||
+// 2. Resolve singleton instance (preventing double instantiation in Next.js HMR development mode)
+const settleInstance =
+  globalThis.settle ||
   new SettleSettle({
     apiKey: process.env.SETTLESETTLE_API_KEY!,
     baseUrl: process.env.SETTLESETTLE_BASE_URL,
   })
 
-if (process.env.NODE_ENV !== 'production') {
-  globalForSettle.settle = settle
-}
+// 3. Assign to globalThis so it is globally accessible directly as 'settle'
+globalThis.settle = settleInstance
+
+// 4. Export it for standard import patterns as well
+export const settle = settleInstance
+
 ```
 
 ---
