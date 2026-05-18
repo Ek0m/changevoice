@@ -67,16 +67,13 @@ export default function WalletBadge({
         
         {/* Actions inside badge */}
         <div className="flex items-center gap-1.5 ml-2 border-l border-zinc-800 pl-2">
-          <button
+          <div
             onClick={handleRefresh}
-            disabled={isRefreshing || isLoading}
-            className={`text-zinc-500 hover:text-zinc-300 p-0.5 rounded-full hover:bg-zinc-800 transition-colors ${
-              isRefreshing ? 'animate-spin text-cyan-400' : ''
-            }`}
+            className={`text-zinc-500 hover:text-zinc-300 p-0.5 rounded-full hover:bg-zinc-800 transition-colors ${isRefreshing ? 'animate-spin text-cyan-400' : ''}`}
             title="Sync Balance"
           >
             <RefreshCw className="h-3.5 w-3.5" />
-          </button>
+          </div>
           <ChevronDown className={`h-4 w-4 text-zinc-500 group-hover:text-zinc-300 transition-transform duration-300 ${isOpen ? 'rotate-180' : ''}`} />
         </div>
       </button>
